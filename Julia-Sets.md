@@ -1,0 +1,1 @@
+Generating pictures of Julia sets is much-beloved computational task. Gorgeous figures emerge from so few lines of code, and the fractal nature of the sets makes no number of pixels adequate. Instead, their insufficiency only begs for more computational power, a deeper and deeper zoom. 
