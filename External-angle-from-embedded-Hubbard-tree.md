@@ -8,6 +8,8 @@ Lemmma 11.14 (page 146) tells us how to find the numerators of the angled intern
 
 We want to describe the bijection between choices of numerator and choices of cyclic order. Here's a guess: A denominator of q corresponds to a characteristic branch point (equivalently a periodic branch orbit) with q arms. When the Hubbard tree is admissible the first return map of the characteristic point permutes the local arms transitively (page 37). The numerator p tells us how many arms the local arm towards 0 moves to be mapped to the local arm to c. Equivalently, it tells us how many arms apart the local arms to 0 and c are. 
 
+The definition of characteristic point (page 34) tells us that characteristic points separate $0$ from $c_1$. In light of this we consider the arc $(0,c_1)$ and all the branch points on this arc. Question: will there ever be non-characteristic branch points on this arc? I want to conjecture that the denominator sequence tells us the degree of these branch points as we travel from $0$ to $c_1$
+
 A test for this conjecture is to find a Hubbard tree whose angled internal addresses have two denominators greater than 2 and confirm there are two branch orbits. Example:
 Internal address = [1,3,7]
 denominators = [3,3] 
