@@ -1,6 +1,7 @@
 Source: TreesBook page 175
+The schematic diagram of algorithms (figure 1.2) suggests that this should be achieved by first embedding the Hubbard tree corresponding to this internal address using corollary 4.11, then calculating the external angle from this embedded Hubbard tree using algorithm 13.6
 
-The implementation of this algorithm requires that the Hubbard tree's endpoints have a cyclic order. How can we obtain a cyclic order on the endpoints from an angled internal address? If we can put a cyclic order on all the branch points this will impose a cyclic order on the endpoints.
+The implementation of algorithm 13.6 requires that the Hubbard tree's endpoints have a cyclic order. How can we obtain a cyclic order on the endpoints from an angled internal address? If we can put a cyclic order on all the branch points this will impose a cyclic order on the endpoints.
 
 Corollary 4.11 (page 40) counts the number of ways to assign cyclic order to the branch points.
 
@@ -10,7 +11,4 @@ We want to describe the bijection between choices of numerator and choices of cy
 
 The definition of characteristic point (page 34) tells us that characteristic points separate $0$ from $c_1$. In light of this we consider the arc $(0,c_1)$ and all the branch points on this arc. Question: will there ever be non-characteristic branch points on this arc? I want to conjecture that the denominator sequence tells us the degree of these branch points as we travel from $0$ to $c_1$
 
-A test for this conjecture is to find a Hubbard tree whose angled internal addresses have two denominators greater than 2 and confirm there are two branch orbits. Example:
-Internal address = [1,3,7]
-denominators = [3,3] 
-
+How do we append the fixed point $\beta$ and its preimage $-\beta$ to a Hubbard tree? This process is described in algorithm 13.6 (page 175) 
