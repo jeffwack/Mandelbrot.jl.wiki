@@ -1,0 +1,9 @@
+## contains a non-fixed periodic branch point
+$\theta = \frac{12}{31}$
+
+$1 \rightarrow 2 \rightarrow 5$
+
+## contains non-characteristic branch points between the critical point and the critical value
+$\theta = \frac{7}{19}$
+
+
