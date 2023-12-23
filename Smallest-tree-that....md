@@ -8,6 +8,7 @@ $\theta = \frac{7}{19}$
 
 ## contains two characteristic cycles
 $1 \rightarrow 3 \rightarrow 7$
-$\theta = \frac{19}{127}
+
+$\theta = \frac{19}{127}$
 
 
