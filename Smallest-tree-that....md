@@ -7,7 +7,7 @@ $1 \rightarrow 2 \rightarrow 5$
 $\theta = \frac{7}{19}$
 
 ## contains a branch point between the critical point and the critical value which is periodic and non-characteristic
-$1 \rightarrow 2 \rightarrow 6 \rightarrow 11
+$1 \rightarrow 2 \rightarrow 6 \rightarrow 11$
 
 ## contains two characteristic cycles
 $1 \rightarrow 3 \rightarrow 7$
