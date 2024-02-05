@@ -1,9 +1,23 @@
 # Some recipes for generating pictures 
 
-1. External rays
+1. External rays (vector)
 * Parameter
 * Angle
 * Radius of 'infinity'
-* Resolution
+* Segment resolution
 * Depth
+* Colors
 
+2. External Binary decomposition (raster)
+* Parameter
+* Grid size
+* Grid location
+* Radius of 'infinity'
+* Angle of decomposition
+* Max iter ~ depth
+* Colors
+
+3. Escape Time (raster)
+* Parameter
+* Escape radius ~ radius of 'infinity'
+* Colors 
