@@ -19,5 +19,7 @@
 
 3. Escape Time (raster)
 * Parameter
+* Grid size 
+* Grid location
 * Escape radius ~ radius of 'infinity'
 * Colors 
