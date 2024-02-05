@@ -21,5 +21,6 @@
 * Parameter
 * Grid size 
 * Grid location
+* Max iter ~ depth
 * Escape radius ~ radius of 'infinity'
 * Colors 
