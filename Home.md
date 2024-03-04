@@ -5,6 +5,6 @@ This figure from [TreesBook](https://www.mat.univie.ac.at/%7Ebruin/talks/TreesBo
 
 ![image](https://github.com/jeffwack111/Spiders/assets/52295204/a991d80f-aaea-4e75-b822-6c58886c6639)
 
-The algorithms implemented here are: 1, 2, 3, 13, 15
+The algorithms implemented here are: 1, 2, 3, 9, 13, 15
 
 jeffwack111@gmail.com
