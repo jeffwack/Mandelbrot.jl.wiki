@@ -32,14 +32,14 @@
 -question: should all generations be plotted? or just the last? does it matter?
 
 # Combos
-From angle
+From angle:
 Boundary of the Julia set with inverse iterates
 +
 Hubbard tree inside
 +
 External rays outside
 
-From angle
+From angle:
 Binary decomp outside
 +
 Binary decomp inside
