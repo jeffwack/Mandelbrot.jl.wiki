@@ -24,3 +24,11 @@
 * Max iter ~ depth
 * Escape radius ~ radius of 'infinity'
 * Colors 
+
+4. Inverse Iterate (vector)
+* Parameter
+* Start point
+* Number of generations
+-question: should all generations be plotted? or just the last? does it matter?
+
+
