@@ -1,3 +1,6 @@
+## Is non-admissible
+1 \rightarrow 2 \rightarrow 4 \rightarrow 5 \rightarrow 6$
+
 ## contains a non-fixed periodic branch point
 $\theta = \frac{12}{31}$
 
