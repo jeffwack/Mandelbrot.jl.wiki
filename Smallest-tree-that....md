@@ -6,9 +6,6 @@ $\theta = \frac{12}{31}$
 
 $1 \rightarrow 2 \rightarrow 5$
 
-## contains a non-characteristic branch point between the critical point and the critical value
-$\theta = \frac{7}{19}$
-
 ## contains a branch point between the critical point and the critical value which is periodic and non-characteristic
 $1 \rightarrow 2 \rightarrow 6 \rightarrow 11$
 
