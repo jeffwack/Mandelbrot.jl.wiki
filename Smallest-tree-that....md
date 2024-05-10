@@ -14,4 +14,7 @@ $1 \rightarrow 3 \rightarrow 7$
 
 $\theta = \frac{19}{127}$
 
+## has beta and minus beta attached to a non-leaf
+$\theta = \frac{5}{31}$
+
 
