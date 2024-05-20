@@ -1,4 +1,4 @@
-Some examples of infinite sequences are:
+Some examples of sequences are:
 * the forward orbit of an angle
 * the binary decomposition of an angle
 * the kneading sequence of an angle
