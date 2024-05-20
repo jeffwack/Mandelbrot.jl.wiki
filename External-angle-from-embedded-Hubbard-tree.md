@@ -11,6 +11,8 @@ We want to describe the bijection between choices of numerator and choices of cy
 
 The definition of characteristic point (page 34) tells us that characteristic points separate $0$ from $c_1$. In light of this we consider the arc $(0,c_1)$ and all the branch points on this arc. 
 
+Calculating the external angles of the points of a Hubbard Tree should look like the process of orienting them. Namely, we should do it using preimages, and we can calculate all the angles one orbit at a time using the critical orbit and the branch orbits. Use the characteristic sets.
+
 $7/19$ shows us an example where there is only a single characteristic point but many branch points, including on the path between zero and one.
 
 How do we append the fixed point $\beta$ and its preimage $-\beta$ to a Hubbard tree? This process is described in algorithm 13.6 (page 175) 
