@@ -1,10 +1,10 @@
 Some examples of infinite sequences are:
-*
--the forward orbit of an angle
--the binary decomposition of an angle
--the kneading sequence of an angle
--the forward orbit of an external dynamic ray
-*
+
+*the forward orbit of an angle
+*the binary decomposition of an angle
+*the kneading sequence of an angle
+*the forward orbit of an external dynamic ray
+
 An infinite sequence which is eventually periodic can be represented by a finite string and a description of how it repeats. A familiar implementation of this is the use of the [overline](https://en.wikipedia.org/wiki/Vinculum_(symbol)) for repeating decimal expansions.
 
 The implementation used here is 
