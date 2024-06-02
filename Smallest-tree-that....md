@@ -17,4 +17,6 @@ $\theta = \frac{19}{127}$
 ## has beta and minus beta attached to a non-leaf
 $\theta = \frac{5}{31}$
 
+##Has preperiodic branch points
+
 
