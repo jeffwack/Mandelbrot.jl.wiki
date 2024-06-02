@@ -18,7 +18,7 @@ $\theta = \frac{19}{127}$
 $\theta = \frac{5}{31}$
 
 ## Has preperiodic branch points
-$\theta = \frac{2}{9}
+$\theta = \frac{2}{9}$
 
 ## Has branch points which are not preimages of a characteristic point
 $\theta = \frac{7}{19}$
